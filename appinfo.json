@@ -1,0 +1,13 @@
+{
+  "id": "com.ambient.home",
+  "version": "1.0.0",
+  "vendor": "Home",
+  "type": "web",
+  "main": "index.html",
+  "title": "Home",
+  "icon": "icon.png",
+  "largeIcon": "largeIcon.png",
+  "bgColor": "#1F1D1B",
+  "resolution": "1920x1080",
+  "disableBackHistoryAPI": true
+}

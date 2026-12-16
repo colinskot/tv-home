@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=1920, height=1080">
+<title>Home</title>
+<link rel="stylesheet" href="css/app.css">
+</head>
+<body>
+<div id="root" role="application" aria-label="Home">
+  <div id="amb" aria-hidden="true"></div>
+  <div id="page">
+    <section id="hero">
+      <div id="clock">
+        <span id="date"></span>
+        <div id="time" class="serif"><span id="hm"></span><span id="ap"></span></div>
+        <div class="rule"></div>
+        <span id="pod" class="serif"></span>
+      </div>
+      <div id="wx">
+        <div class="bleed" aria-hidden="true"></div>
+        <div class="sky" aria-hidden="true"></div>
+        <div class="now"><span id="temp" class="serif"></span><span id="cond"></span><span id="hilo"></span></div>
+        <div id="hours"></div>
+      </div>
+      <div id="photos">
+        <div class="frame" aria-hidden="true"></div>
+        <button id="photoBtn" class="nav" data-id="photos"></button>
+        <div id="photoCap">
+          <span style="display:flex;flex-direction:column;gap:4px"><span class="name" id="album"></span><span class="sub" id="slideCap"></span></span>
+          <span style="display:flex;align-items:center;gap:14px;padding-bottom:2px"><span id="vidChip"></span><span id="dots"></span></span>
+        </div>
+      </div>
+    </section>
+    <section id="apps" class="dock" aria-label="Apps"></section>
+    <section id="bar" class="dock" aria-label="Inputs and settings">
+      <div class="l" id="inputs"></div>
+      <div class="r">
+        <button class="nav pill" data-id="sound" id="soundBtn"></button>
+        <button class="nav pill" data-id="picture" id="picBtn"></button>
+        <button class="nav pill round" data-id="settings" id="setBtn" aria-label="Quick settings"></button>
+      </div>
+    </section>
+  </div>
+  <div id="scrim"></div>
+  <div class="sheet" id="cast" role="dialog" aria-label="Cast"></div>
+  <aside id="panel" aria-label="Quick settings"></aside>
+  <div id="toast" role="status"></div>
+</div>
+<script src="js/config.js"></script>
+<script src="photos/list.js"></script>
+<script src="js/glyphs.js"></script>
+<script src="js/sound.js"></script>
+<script src="js/tv.js"></script>
+<script src="js/weather.js"></script>
+<script src="js/app.js"></script>
+</body>
+</html>
